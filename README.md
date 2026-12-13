@@ -29,6 +29,7 @@
  
 
 ## 🌟 Featured Projects
+### [se-deploy-plugin] ()
 ### [adserasinghe page](https://adserasinghe.github.io/)  
 ### [Sinhala Finetune](https://github.com/adserasinghe/sinhala-finetune)
 
